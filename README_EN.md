@@ -25,6 +25,11 @@ This PDF data is not only easy for humans to read but is also **semantically str
 *  📖 **Stitch Patterns Manual & Web Guide** : https://labo.com/CraftBand/manual/stitch-patterns-catalog/
 *  📐 **Level 1 (Vertical & Horizontal Stitches) Specifications** : https://labo.com/CraftBand/ppband/level1-vh-variations/
 *  💎 **Level 2 (Cross-Based Stitches) Specifications** : https://labo.com/CraftBand/ppband/cross-based-category/
+* **Web Color & Band-Width Simulator（CraftBand WebTools）**:
+  - [CraftBand Project](https://github.com/MihoHarusawa/CraftBand)
+  - [Along Lines Calc（Along-Lines Pattern Simulators）](https://mihoharusawa.github.io/CraftBand/WordPress/along-lines-calc/along-lines-calc.md)
+  - [Cross Base Calc（Cross-Base Pattern Simulators）](https://mihoharusawa.github.io/CraftBand/WordPress/cross-base-calc/cross-base-calc.md).
+  - [WebTools API Specifications](https://mihoharusawa.github.io/CraftBand/WordPress/api_specification.html)
 
 #### 💾 Downloads
 This repository hosts the original, uncompressed high-quality master file : [Releases](https://github.com/MihoHarusawa/pp-band-stitch-catalog/releases/latest)
