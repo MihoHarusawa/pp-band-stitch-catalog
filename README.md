@@ -38,7 +38,7 @@ PPバンドの後差しで構成される様々な幾何学模様を、論理的
 *   📖 **ステッチパターン図鑑（Web元情報・解説）**: [https://labo.com/CraftBand/manual/stitch-patterns-catalog/](https://labo.com/CraftBand/manual/stitch-patterns-catalog/)
 *   📐 **レベル1（縦横に差す直線系）の基本仕様・コード定義**: [https://labo.com/CraftBand/ppband/level1-vh-variations/](https://labo.com/CraftBand/ppband/level1-vh-variations/)
 *   💎 **レベル2（クロスベース）の基本仕様・コード定義**: [https://labo.com/CraftBand/ppband/cross-based-category/](https://labo.com/CraftBand/ppband/cross-based-category/)
-* **Web色幅シミュレーター（CraftBand WebTools）**:
+* **Web色幅シミュレーター（開発者・AI向け技術仕様）**:
   - [CraftBand プロジェクト](https://github.com/MihoHarusawa/CraftBand)
   - [Along Lines Calc（縦横ベース模様シミュレーター）](https://mihoharusawa.github.io/CraftBand/WordPress/along-lines-calc/along-lines-calc.md)
   - [Cross Base Calc（クロスベース模様シミュレーター）](https://mihoharusawa.github.io/CraftBand/WordPress/cross-base-calc/cross-base-calc.md).
