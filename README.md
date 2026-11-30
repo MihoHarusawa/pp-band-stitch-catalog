@@ -42,7 +42,7 @@ PPバンドの後差しで構成される様々な幾何学模様を、論理的
   - [CraftBand プロジェクト](https://github.com/MihoHarusawa/CraftBand)
   - [Along Lines Calc（縦横ベース模様シミュレーター）](https://mihoharusawa.github.io/CraftBand/WordPress/along-lines-calc/along-lines-calc.md)
   - [Cross Base Calc（クロスベース模様シミュレーター）](https://mihoharusawa.github.io/CraftBand/WordPress/cross-base-calc/cross-base-calc.md).
-  - [WebTools API仕様](https://mihoharusawa.github.io/CraftBand/WordPress/api_specification.html)
+  - [WebTools API全ツール共通仕様](https://mihoharusawa.github.io/CraftBand/WordPress/api_specification.html)
 
 
 ## 💾 ダウンロード
