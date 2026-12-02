@@ -2,7 +2,7 @@
 
 # 🧳 pp-band-stitch-catalog
 
-## PP-BAND STITCH PATTERNS CATALOG (ver. 1.0)
+## PP-BAND STITCH PATTERNS CATALOG
 This is the official repository for the "PP-BAND STITCH PATTERNS CATALOG," a systematic catalog and logical coding framework for various geometric weaving patterns constructed by post-inserting PP-bands.
 
 #### 📖 About the Catalog
