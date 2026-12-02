@@ -2,7 +2,7 @@
 
 # 🧳 pp-band-stitch-catalog
 
-## ステッチパターン図鑑 / PP-BAND STITCH PATTERNS CATALOG (ver. 1.0)
+## ステッチパターン図鑑 / PP-BAND STITCH PATTERNS CATALOG
 
 PPバンドの後差しで構成される様々な幾何学模様を、論理的なコード体系としてハック・体系化したステッチパターン図鑑の公式リポジトリです。
 
